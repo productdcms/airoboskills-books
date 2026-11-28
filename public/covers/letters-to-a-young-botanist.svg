@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="600" viewBox="0 0 410 600" role="img" aria-label="Letters to a Young Botanist by Maya Linwood">
+  <defs>
+    <linearGradient id="bg-letters-to-a-young-botanist" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <linearGradient id="spine-letters-to-a-young-botanist" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="410" height="600" rx="8" fill="url(#bg-letters-to-a-young-botanist)"/>
+  <rect x="0" y="0" width="22" height="600" rx="4" fill="url(#spine-letters-to-a-young-botanist)"/>
+  <rect x="22" y="18" width="370" height="564" rx="4" fill="none" stroke="#047857" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="147" y="30" width="116" height="22" rx="11" fill="#047857" fill-opacity="0.18"/>
+  <text x="205" y="45" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="#064e3b" opacity="0.88">DEMO EDITION</text>
+  
+      <path d="M205 225 C205 160 205 110 205 78" fill="none" stroke="#047857" stroke-width="3" stroke-linecap="round"/>
+      <path d="M205 175 C165 165 148 138 158 118 C178 122 195 142 205 175 Z" fill="#10b981" opacity="0.8"/>
+      <path d="M205 148 C245 138 262 110 250 92 C230 96 214 118 205 148 Z" fill="#059669" opacity="0.85"/>
+      <path d="M205 118 C175 106 164 85 175 72 C190 78 200 96 205 118 Z" fill="#34d399" opacity="0.85"/>
+    
+  <text x="205" y="278" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="34" letter-spacing="1.2" fill="#064e3b">LETTERS TO</text>
+  <text x="205" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="34" letter-spacing="1.2" fill="#064e3b">A YOUNG</text>
+  <text x="205" y="366" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="34" letter-spacing="1.2" fill="#064e3b">BOTANIST</text>
+  <line x1="161" y1="416" x2="249" y2="416" stroke="#047857" stroke-width="2" opacity="0.7"/>
+  <text x="205" y="444" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#064e3b" opacity="0.88">On Sketching, Herbaria &amp; Patience</text>
+  <text x="205" y="548" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#064e3b">MAYA LINWOOD</text>
+</svg>

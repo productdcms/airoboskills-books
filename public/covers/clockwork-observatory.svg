@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="600" viewBox="0 0 390 600" role="img" aria-label="The Clockwork Observatory by Arthur Pendelton">
+  <defs>
+    <linearGradient id="bg-clockwork-observatory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#881337"/>
+      <stop offset="100%" stop-color="#4c0519"/>
+    </linearGradient>
+    <linearGradient id="spine-clockwork-observatory" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="600" rx="8" fill="url(#bg-clockwork-observatory)"/>
+  <rect x="0" y="0" width="22" height="600" rx="4" fill="url(#spine-clockwork-observatory)"/>
+  <rect x="22" y="18" width="350" height="564" rx="4" fill="none" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="137" y="30" width="116" height="22" rx="11" fill="#fbbf24" fill-opacity="0.18"/>
+  <text x="195" y="45" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="#fef2f2" opacity="0.88">DEMO • ENQUIRY ONLY</text>
+  
+      <circle cx="195" cy="145" r="54" fill="none" stroke="#fbbf24" stroke-width="3"/>
+      <circle cx="195" cy="145" r="36" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-dasharray="6 4"/>
+      <circle cx="195" cy="145" r="10" fill="#fbbf24"/>
+      <line x1="195" y1="78" x2="195" y2="212" stroke="#fbbf24" stroke-width="1.5" opacity="0.6"/>
+      <line x1="128" y1="145" x2="262" y2="145" stroke="#fbbf24" stroke-width="1.5" opacity="0.6"/>
+      <circle cx="242" cy="96" r="4" fill="#fde68a"/>
+      <circle cx="144" cy="108" r="3" fill="#fde68a"/>
+      <circle cx="250" cy="190" r="3.5" fill="#fde68a"/>
+    
+  <text x="195" y="278" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="34" letter-spacing="1.2" fill="#fef2f2">THE CLOCKWORK</text>
+  <text x="195" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="34" letter-spacing="1.2" fill="#fef2f2">OBSERVATORY</text>
+  <line x1="151" y1="372" x2="239" y2="372" stroke="#fbbf24" stroke-width="2" opacity="0.7"/>
+  <text x="195" y="400" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#fef2f2" opacity="0.88">A Brass &amp; Starlight Mystery</text>
+  <text x="195" y="548" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#fef2f2">ARTHUR PENDELTON</text>
+</svg>

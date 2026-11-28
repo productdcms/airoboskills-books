@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="920" viewBox="0 0 680 920" role="img" aria-label="The Clockwork Observatory — Sample Page 1 of 2">
+  <rect width="680" height="920" fill="#fbf8f1"/>
+  <rect x="24" y="24" width="632" height="872" fill="none" stroke="#e7e0d3" stroke-width="1.5"/>
+  <text x="72" y="68" font-family="system-ui, -apple-system, sans-serif" font-size="11" letter-spacing="1.6" fill="#78716c">THE CLOCKWORK OBSERVATORY</text>
+  <text x="608" y="68" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="12" fill="#78716c">Arthur Pendelton</text>
+  <line x1="72" y1="82" x2="608" y2="82" stroke="#e7e0d3" stroke-width="1"/>
+  <text x="72" y="132" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#9a3412">PROLOGUE • THE MISSING EPHEMERIS</text>
+  <line x1="72" y1="148" x2="180" y2="148" stroke="#d6d3d1" stroke-width="1.5"/>
+  <text x="72" y="190" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">High above the chimney smoke of Greenwich, the</text>
+  <text x="72" y="220" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">copper dome of Blackheath Observatory groaned softly</text>
+  <text x="72" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">as its counterweight gear engaged for the midnight</text>
+  <text x="72" y="280" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">transit.</text>
+  <text x="94" y="326" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">Sixteen-year-old Thomas Halstead held the lantern</text>
+  <text x="72" y="356" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">steady while Master Finch wiped condensation from</text>
+  <text x="72" y="386" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">the brass micrometer. Outside, frost glittered along</text>
+  <text x="72" y="416" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">the iron catwalk.</text>
+  <text x="94" y="462" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">'Read the vernier again, boy,' Finch murmured,</text>
+  <text x="72" y="492" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">squinting down the length of the refractor. 'Either</text>
+  <text x="72" y="522" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">Saturn has wandered off its tables, or someone</text>
+  <text x="72" y="552" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">altered the sidereal regulator before dusk.'</text>
+  <text x="94" y="598" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">Thomas leaned closer to the mahogany pendulum case.</text>
+  <text x="72" y="628" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">Tucked behind the escapement wheel was not dust or</text>
+  <text x="72" y="658" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">oil—it was a folded slip of vellum sealed with blue</text>
+  <text x="72" y="688" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1c1917">wax.</text>
+  <line x1="72" y1="846" x2="608" y2="846" stroke="#e7e0d3" stroke-width="1"/>
+  <text x="72" y="872" font-family="system-ui, -apple-system, sans-serif" font-size="11" letter-spacing="1.2" fill="#a8a29e">DEMO SAMPLE PREVIEW • PAGE 1 OF 2</text>
+  <text x="608" y="872" text-anchor="end" font-family="Georgia, serif" font-size="14" fill="#57534e">1</text>
+</svg>

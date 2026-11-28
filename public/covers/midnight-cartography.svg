@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="580" viewBox="0 0 400 580" role="img" aria-label="Midnight Cartography by Soren Lindqvist">
+  <defs>
+    <linearGradient id="bg-midnight-cartography" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="spine-midnight-cartography" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="580" rx="8" fill="url(#bg-midnight-cartography)"/>
+  <rect x="0" y="0" width="22" height="580" rx="4" fill="url(#spine-midnight-cartography)"/>
+  <rect x="22" y="18" width="360" height="544" rx="4" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="142" y="30" width="116" height="22" rx="11" fill="#38bdf8" fill-opacity="0.18"/>
+  <text x="200" y="45" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="#f8fafc" opacity="0.88">DEMO EDITION</text>
+  
+      <circle cx="200" cy="145" r="58" fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.8"/>
+      <ellipse cx="200" cy="145" rx="28" ry="58" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.6"/>
+      <ellipse cx="200" cy="145" rx="58" ry="22" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.6"/>
+      <path d="M200 76 L207 138 L268 145 L207 152 L200 214 L193 152 L132 145 L193 138 Z" fill="#bae6fd" opacity="0.85"/>
+    
+  <text x="200" y="278" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="34" letter-spacing="1.2" fill="#f8fafc">MIDNIGHT</text>
+  <text x="200" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="34" letter-spacing="1.2" fill="#f8fafc">CARTOGRAPHY</text>
+  <line x1="156" y1="372" x2="244" y2="372" stroke="#38bdf8" stroke-width="2" opacity="0.7"/>
+  <text x="200" y="400" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#f8fafc" opacity="0.88">Phantom Islands &amp; Hand-Engraved Charts</text>
+  <text x="200" y="528" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#f8fafc">SOREN LINDQVIST</text>
+</svg>
